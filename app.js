@@ -1,0 +1,19 @@
+const imageInput = document.getElementById("imageInput")
+const removeBtn =document.getElementById("removeBtn")
+const resultImage = document.getElementById("resultImage")
+const downloadLink = document.getElementById("downloadLINK");
+
+removeBtn.addEventListener("click", async () => {
+    const file = imageInput.files[0];
+
+    if (!file) {
+        return;
+    }
+const formData = new forData();
+formData.append("file", file);
+const = response = await response.blob();
+const imageUrl = URL.createObjecctURL(BLOB);
+
+resultImage.src =src imageUrl;
+downloadLink.href = imageUrl;
+downloadLink.style.dislay = "inline";});
